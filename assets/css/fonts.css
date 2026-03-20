@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/*** *** *** FONTS TITRE & PARAGRAPHE *** *** ***/
+h1, h2, h3, h5 {
+    font-family: 'Montserrat', sans-serif;
+    color: black;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+h2 {
+    font-size: 34px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+p {
+    font-family: "Noto sans", sans-serif;
+    font-size: 16px;
+    color: black;
+}
+
+
+/*** *** *** EXECPTION HEADER *** *** ***/
+header a {
+    font-family: "Noto sans", sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+
+/*** *** *** EXECPTION CITATION *** *** ***/
+.citation span {
+    font-family: "Noto sans", sans-serif;
+    font-size: 20.8px;
+}
+
+.citation p {
+    color: black;
+}
+
+
+/*** *** *** EXECPTION CARD *** *** ***/
+.card-explore-the-world h2 {
+    color: white;
+}
+
+.card-explore-the-world p {
+    color: white;
+}
+
+.card-explore-the-world > hr {
+    text-align: left;
+}
+
+
+/*** *** *** EXECPTION FOOTER *** *** ***/
+footer p{
+    font-size: 16px;
+    color: white;
+    margin: 0px;
+}

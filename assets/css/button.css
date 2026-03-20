@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.button {
+    font-family: "Noto sans", sans-serif;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    background-color: #fb2056;
+    padding: 10px 40px;
+    border: 1px;
+    border-radius: 80px;
+}
